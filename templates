@@ -1,0 +1,43 @@
+#New bird
+{
+        name: "Bird Name",
+        photos: [
+          {
+            src: "photos/filename.jpg",
+            caption: "Your caption",
+            details: "Place · Date"
+          }
+        ],
+        notes: ``
+      },
+
+#multiple photos per bird
+photos: [
+          {
+            src: "photos/filename1.jpg",
+            caption: "Your caption",
+            details: "Place · Date"
+          },
+          {
+            src: "photos/filename2.jpg",
+            caption: "",
+            details: "Place · Date"
+          }
+        ],
+
+#no photos
+{
+        name: "Bird Name",
+        photos: [],
+        notes: ``
+      },
+
+#new region
+{
+    id: "region-id",
+    name: "Region Name",
+    description: "Short description of the region.",
+    birds: [
+
+    ]
+  },
